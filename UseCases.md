@@ -1,0 +1,9 @@
+- create a new data package from existing third-party database
+- create a new data package from existing data packages by computation
+- update a data package for new input data (create a new version)
+- update algorithm to create a data package (create a new version)
+   - variant: use a new data package as input
+- use data in data package without the tool
+- visualize data flow
+- create a reproducible set of data packages
+- publish how-to-reproduce document
