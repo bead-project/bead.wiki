@@ -1,3 +1,4 @@
 Welcome to the lib wiki!
 
-See [Use cases](UseCases)
+- [Concepts](Concepts)
+- [Use cases](UseCases)
